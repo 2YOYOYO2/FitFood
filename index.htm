@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitFood - Healthy Living</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+   <style>
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #fff8f0 0%, #fff3e0 100%);
+      color: #3e2723;
+      text-align: center;
+    }
+
+    nav {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 2rem;
+      z-index: 1000;
+      background: linear-gradient(45deg, #fff8f0, #ffecd2);
+      padding: 10px 25px;
+      border-radius: 30px;
+      box-shadow: 0 4px 15px rgba(255, 153, 51, 0.3);
+    }
+
+    nav a {
+      color: #d84315;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #2e7d32;
+    }
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* Use the curry+naan image from your assets or hosted URL: */
+  background-image: linear-gradient(to bottom, rgba(255,153,51,0.5), rgba(46,125,50,0.5)),
+    url('https://www.eatingwell.com/thmb/SgJu29l-PDb9YarmY5BnGAbwP0w=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/eat-the-rainbow-chopped-salad-with-basil-mozzarella-beauty-184-278133-4000x4000-ef8f3f0ad7134d2b860c51f5e7b38ce5.jpg');
+  background-size: cover;
+  background-position: center;
+  text-shadow: 1px 1px 3px #000;
+  color: #fff8f0;
+  padding: 0 20px;
+}
+
+    .hero h1 {
+      font-size: 4rem;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+      color: #fffaf0;
+    }
+
+    .hero p {
+      font-size: 1.4rem;
+      margin-bottom: 2rem;
+      color: #ffe0b2;
+    }
+
+    .btn {
+      background: linear-gradient(45deg, #ff9933, #2e7d32);
+      color: #fff;
+      padding: 0.8rem 1.8rem;
+      border: none;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.4s ease;
+    }
+
+    .btn:hover {
+      background: linear-gradient(45deg, #e65100, #1b5e20);
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 120px 20px 80px;
+      max-width: 1000px;
+      margin: 0 auto;
+      background: #fffef9;
+      scroll-margin-top: 120px;
+      border-bottom: 1px solid #ffcc80;
+    }
+
+    section h2 {
+      font-size: 3rem;
+      color: #bf360c;
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+
+    section p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: #4e342e;
+    }
+
+    .section-image {
+      max-width: 100%;
+      height: auto;
+      margin: 30px 0;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(230, 81, 0, 0.3);
+    }
+
+    .plan-card {
+      background-color: #fff3e0;
+      padding: 30px;
+      border-radius: 20px;
+      width: 280px;
+      transition: 0.3s ease;
+    }
+
+    .plan-basic {
+      border: 2px solid #ff9800;
+      box-shadow: 0 0 12px #ff9800;
+    }
+
+    .plan-premium {
+      border: 2px solid #2e7d32;
+      box-shadow: 0 0 12px #2e7d32;
+    }
+
+    .plan-elite {
+      border: 2px solid #6a1b9a;
+      box-shadow: 0 0 12px #6a1b9a;
+    }
+
+    a {
+      transition: color 0.3s ease;
+    }
+
+    a:hover {
+      color: #1a73e8;
+    }
+  
+  
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#recipes">Recipes</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero" id="home">
+    <h1>FitFood</h1>
+    <p>Healthy and Delicious Food, Simple Weight Loss, Sustainable Living</p>
+    <button class="btn">Start Your Journey</button>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Us</h2>
+    <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=1000&q=80" class="section-image" alt="Indian Healthy Food">
+    <p>
+      FitFood is dedicated to helping people achieve healthy weight loss without giving up delicious flavors. We create customized meal plans, grocery lists, and workouts designed for the Healthy and Delicious lifestyle. 
+      <br><br>
+      Whether you’re a busy professional, a homemaker, or a fitness enthusiast, we help you eat better while still enjoying Cookies and Coffee in a healthier way.
+    </p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1000&q=80" class="section-image" alt="Meal Plans">
+    <p>
+      ✅ Personalized delicious Meal Plans for Weight Loss<br>
+      ✅ Weekly Grocery Lists with Affordable Options<br>
+      ✅ Quick & Healthy delicious Recipes<br>
+      ✅ Home Workouts & Yoga Routines for everyone<br>
+    </p>
+  </section>
+
+  <!-- RECIPES -->
+  <section id="recipes">
+    <h2>Recipes & Grocery Plans</h2>
+    <img src="https://cdn.pixabay.com/photo/2017/01/23/08/45/cake-2001781_1280.jpg" class="section-image" alt="Healthy Recipes">
+    <p>
+      Discover healthy versions of your favorite foods like Ice cream, Oats, milkshakes, and Cookies. Each recipe is designed for weight loss while keeping the authentic taste intact.
+      <br><br>
+      Our smart grocery lists help you shop efficiently with foods and superfoods that promote fat loss.
+    </p>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing">
+    <h2>Pricing Plans</h2>
+    <p>Choose a plan that fits your health journey:</p>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px; margin-top:30px;">
+      <div class="plan-card plan-basic">
+        <h3 style="color:#ff9800;">Basic</h3>
+        <p style="color:#e65100; font-size:1.2rem;">$9 / month</p>
+        <ul style="list-style:none; padding:0;">
+          <li>✅ 10 Healthy Recipes</li>
+          <li>✅ Weekly Grocery List</li>
+          <li>✅ Basic Workout Plan</li>
+        </ul>
+      </div>
+      <div class="plan-card plan-premium">
+        <h3 style="color:#2e7d32;">Premium</h3>
+        <p style="color:#1b5e20; font-size:1.2rem;">$29 / month</p>
+        <ul style="list-style:none; padding:0;">
+          <li>✅ 25 Healthy Recipes</li>
+          <li>✅ Customized Grocery Plan</li>
+          <li>✅ Guided Yoga & Home Workouts</li>
+        </ul>
+      </div>
+      <div class="plan-card plan-elite">
+        <h3 style="color:#6a1b9a;">Elite</h3>
+        <p style="color:#4a148c; font-size:1.2rem;">$99 / month</p>
+        <ul style="list-style:none; padding:0;">
+          <li>✅ All Premium Benefits</li>
+          <li>✅ 1-on-1 Nutrition Coaching</li>
+          <li>✅ Festive Healthy Recipes</li>
+          <li>✅ Monthly Progress Report</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>
+      📧 Email: <a href="mailto:hello@FitFood.in" style="color:#e65100;">hello@FitFood.in</a><br>
+      📱 WhatsApp: <a href="#" style="color:#2e7d32;">We currently do not use WhatsApp</a><br><br>
+      Follow us on Instagram for daily tips: <a href="https://instagram.com" target="_blank" style="color:#6a1b9a;">@FitFood</a>
+    </p>
+  </section>
+</body>
+</html>
